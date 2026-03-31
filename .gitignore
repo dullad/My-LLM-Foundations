@@ -1,0 +1,23 @@
+# Python / 环境
+__pycache__/
+*.py[cod]
+.env
+.venv/
+env/
+venv/
+*.swp
+
+# 深度学习特定
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+runs/
+wandb/
+
+# 数据集
+*.txt
+*.csv
+*.jsonl
+data/
+dataset/
